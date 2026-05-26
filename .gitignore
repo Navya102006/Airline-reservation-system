@@ -1,0 +1,34 @@
+# Backend build files
+backend/target/
+
+# Frontend dependencies
+frontend/node_modules/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven optional files
+/dependency-reduced-pom.xml
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ user files
+/shelf/
+/workspace.xml
+/mavenHomeManager.xml
