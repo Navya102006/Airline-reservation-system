@@ -10,7 +10,6 @@ import com.airline.repository.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
-import com.airline.security.JwtUtil;
 
 import org.springframework.stereotype.Service;
 
@@ -22,8 +21,6 @@ public class AuthService {
 
     @Autowired
     private PasswordEncoder passwordEncoder;
-    @Autowired
-    private JwtUtil jwtUtil;
 
     // Register User
     public String register(
@@ -86,8 +83,6 @@ public class AuthService {
             return "Invalid Password";
         }
 
-        return jwtUtil.generateToken(
-                user.getUsername()
-        );
+        return "Login successful";
     }
 }
